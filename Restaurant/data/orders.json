@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "customerName": "Lena",
+    "orderItems": []
+  },
+  {
+    "id": 2,
+    "customerName": "Ahmed",
+    "orderItems": []
+  }
+]

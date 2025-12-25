@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Margherita",
+    "price": 25,
+    "categoryId": 1
+  },
+  {
+    "id": 2,
+    "name": "Pomegranate",
+    "price": 5,
+    "categoryId": 2
+  },
+  {
+    "id": 3,
+    "name": "Beef Burger",
+    "price": 10,
+    "categoryId": 3
+  },
+  {
+    "id": 4,
+    "name": "Pepsi",
+    "price": 3,
+    "categoryId": 4
+  }
+]
